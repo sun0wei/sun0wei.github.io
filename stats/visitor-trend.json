@@ -2,8 +2,8 @@
   "version": 1,
   "source": "51la-trend-day",
   "startDay": "2025-01-01",
-  "endDay": "2026-11-27",
-  "updatedAt": "2026-11-27T20:30:15.545Z",
+  "endDay": "2026-11-30",
+  "updatedAt": "2026-12-01T00:42:57.574Z",
   "days": [
     {
       "time": "2025-01-01",
@@ -6964,6 +6964,36 @@
       "ip": 4,
       "bounceRate": 0.6667,
       "avgDuration": 505960
+    },
+    {
+      "time": "2026-11-28",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
+    },
+    {
+      "time": "2026-11-29",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 2,
+      "pv": 20,
+      "ip": 1,
+      "bounceRate": 0.5,
+      "avgDuration": 851874.5
+    },
+    {
+      "time": "2026-11-30",
+      "uv": 3,
+      "newUserCount": 2,
+      "sv": 5,
+      "pv": 23,
+      "ip": 3,
+      "bounceRate": 0.4,
+      "avgDuration": 26420.6
     }
   ],
   "months": [
@@ -7211,14 +7241,14 @@
     },
     {
       "time": "2026-11",
-      "uv": 68,
-      "newUserCount": 33,
-      "sv": 153,
-      "pv": 771,
-      "ip": 67,
-      "bounceRate": 0.4599259259259259,
-      "avgDuration": 959555.0277444444,
-      "days": 27
+      "uv": 73,
+      "newUserCount": 35,
+      "sv": 161,
+      "pv": 815,
+      "ip": 72,
+      "bounceRate": 0.4772666666666667,
+      "avgDuration": 892876.0283033333,
+      "days": 30
     }
   ]
 }
