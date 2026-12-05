@@ -3,8 +3,8 @@
   "windowDays": null,
   "retention": "all",
   "windowStart": "2026-10-30",
-  "windowEnd": "2026-12-03",
-  "updatedAt": "2026-12-04T12:58:35.854Z",
+  "windowEnd": "2026-12-04",
+  "updatedAt": "2026-12-05T06:02:40.602Z",
   "truncated": false,
   "unmappedRegions": {
     "江西省-赣州市": 134,
@@ -24,16 +24,19 @@
     "黑龙江省-哈尔滨市": 1,
     "新疆维吾尔自治区-乌鲁木齐市": 1,
     "弗吉尼亚州-阿什本": 1,
-    "江苏省-南京市": 1
+    "江苏省-南京市": 1,
+    "北京市-北京市": 1,
+    "江苏省-盐城市": 1,
+    "新泽西州-北伯根": 1
   },
   "countries": [
     {
       "name": "China",
-      "value": 142
+      "value": 143
     },
     {
       "name": "United States",
-      "value": 2
+      "value": 4
     },
     {
       "name": "纽约州-纽约",
@@ -94,6 +97,14 @@
     {
       "name": "Spain",
       "value": 1
+    },
+    {
+      "name": "北京市-北京市",
+      "value": 1
+    },
+    {
+      "name": "新泽西州-北伯根",
+      "value": 1
     }
   ],
   "provinces": [
@@ -103,7 +114,7 @@
     },
     {
       "name": "江苏省",
-      "value": 2
+      "value": 3
     },
     {
       "name": "湖南省",
@@ -123,6 +134,10 @@
     },
     {
       "name": "新疆维吾尔自治区",
+      "value": 1
+    },
+    {
+      "name": "北京市",
       "value": 1
     }
   ],
@@ -645,6 +660,29 @@
       },
       "truncated": false,
       "updatedAt": "2026-12-03T23:48:26.468Z"
+    },
+    "2026-12-04": {
+      "totalSessions": 5,
+      "countries": {
+        "北京市-北京市": 1,
+        "United States": 2,
+        "China": 1,
+        "新泽西州-北伯根": 1
+      },
+      "provinces": {
+        "北京市": 1,
+        "江苏省": 1
+      },
+      "unmapped": {
+        "北京市-北京市": 1,
+        "江苏省-盐城市": 1,
+        "新泽西州-北伯根": 1
+      },
+      "articles": {
+        "/posts/a05fb7b9.html": 1
+      },
+      "truncated": false,
+      "updatedAt": "2026-12-05T06:02:40.602Z"
     }
   }
 }
