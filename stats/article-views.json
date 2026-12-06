@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "51la-visitor-detail-entry-page",
-  "updatedAt": "2026-12-05T06:02:40.603Z",
+  "updatedAt": "2026-12-06T05:51:37.251Z",
   "paths": {
     "/posts/92b52f88.html": 6,
     "/posts/442577e4.html": 1,
@@ -16,7 +16,8 @@
     "/posts/17f66458.html": 2,
     "/posts/c1b2995b.html": 1,
     "/posts/627eec32.html": 3,
-    "/posts/a05fb7b9.html": 1
+    "/posts/a05fb7b9.html": 1,
+    "/posts/93a65675.html": 1
   },
   "days": {
     "2026-11-03": {
@@ -91,6 +92,9 @@
     },
     "2026-12-04": {
       "/posts/a05fb7b9.html": 1
+    },
+    "2026-12-05": {
+      "/posts/93a65675.html": 1
     }
   }
 }
