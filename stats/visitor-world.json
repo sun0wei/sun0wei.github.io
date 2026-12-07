@@ -3,12 +3,12 @@
   "windowDays": null,
   "retention": "all",
   "windowStart": "2026-10-30",
-  "windowEnd": "2026-12-05",
-  "updatedAt": "2026-12-06T05:51:37.250Z",
+  "windowEnd": "2026-12-06",
+  "updatedAt": "2026-12-07T06:16:52.533Z",
   "truncated": false,
   "unmappedRegions": {
-    "江西省-赣州市": 134,
-    "湖南省-长沙市": 1,
+    "江西省-赣州市": 138,
+    "湖南省-长沙市": 2,
     "安徽省-滁州市": 1,
     "弗吉尼亚州-里士满": 1,
     "加利福尼亚州-未知": 1,
@@ -28,12 +28,13 @@
     "北京市-北京市": 1,
     "江苏省-盐城市": 1,
     "新泽西州-北伯根": 1,
-    "安徽省-蚌埠市": 1
+    "安徽省-蚌埠市": 1,
+    "密歇根州-底特律": 1
   },
   "countries": [
     {
       "name": "China",
-      "value": 144
+      "value": 149
     },
     {
       "name": "United States",
@@ -106,24 +107,28 @@
     {
       "name": "新泽西州-北伯根",
       "value": 1
+    },
+    {
+      "name": "密歇根州-底特律",
+      "value": 1
     }
   ],
   "provinces": [
     {
       "name": "江西省",
-      "value": 135
+      "value": 139
     },
     {
       "name": "江苏省",
       "value": 3
     },
     {
-      "name": "安徽省",
+      "name": "湖南省",
       "value": 2
     },
     {
-      "name": "湖南省",
-      "value": 1
+      "name": "安徽省",
+      "value": 2
     },
     {
       "name": "上海市",
@@ -701,6 +706,27 @@
       },
       "truncated": false,
       "updatedAt": "2026-12-06T05:51:37.250Z"
+    },
+    "2026-12-06": {
+      "totalSessions": 6,
+      "countries": {
+        "China": 5,
+        "密歇根州-底特律": 1
+      },
+      "provinces": {
+        "江西省": 4,
+        "湖南省": 1
+      },
+      "unmapped": {
+        "江西省-赣州市": 4,
+        "密歇根州-底特律": 1,
+        "湖南省-长沙市": 1
+      },
+      "articles": {
+        "/posts/42149b4c.html": 1
+      },
+      "truncated": false,
+      "updatedAt": "2026-12-07T06:16:52.533Z"
     }
   }
 }
