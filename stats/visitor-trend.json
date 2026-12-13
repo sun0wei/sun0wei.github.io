@@ -2,8 +2,8 @@
   "version": 1,
   "source": "51la-trend-day",
   "startDay": "2025-01-01",
-  "endDay": "2026-12-11",
-  "updatedAt": "2026-12-12T04:52:11.826Z",
+  "endDay": "2026-12-12",
+  "updatedAt": "2026-12-13T03:37:15.949Z",
   "days": [
     {
       "time": "2025-01-01",
@@ -7104,6 +7104,16 @@
       "ip": 2,
       "bounceRate": 1,
       "avgDuration": 0
+    },
+    {
+      "time": "2026-12-12",
+      "uv": 1,
+      "newUserCount": 1,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
     }
   ],
   "months": [
@@ -7362,14 +7372,14 @@
     },
     {
       "time": "2026-12",
-      "uv": 21,
-      "newUserCount": 14,
-      "sv": 30,
-      "pv": 121,
-      "ip": 21,
-      "bounceRate": 0.5893909090909091,
-      "avgDuration": 349750.9575727273,
-      "days": 11
+      "uv": 22,
+      "newUserCount": 15,
+      "sv": 31,
+      "pv": 122,
+      "ip": 22,
+      "bounceRate": 0.6236083333333333,
+      "avgDuration": 320605.0444416667,
+      "days": 12
     }
   ]
 }
