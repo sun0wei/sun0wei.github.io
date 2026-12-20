@@ -3,11 +3,11 @@
   "windowDays": null,
   "retention": "all",
   "windowStart": "2026-10-30",
-  "windowEnd": "2026-12-15",
-  "updatedAt": "2026-12-16T11:00:27.490Z",
+  "windowEnd": "2026-12-19",
+  "updatedAt": "2026-12-20T03:41:33.813Z",
   "truncated": false,
   "unmappedRegions": {
-    "江西省-赣州市": 147,
+    "江西省-赣州市": 153,
     "湖南省-长沙市": 2,
     "安徽省-滁州市": 1,
     "弗吉尼亚州-里士满": 1,
@@ -19,7 +19,7 @@
     "法兰西岛大区-巴黎": 1,
     "纽约州-纽约": 2,
     "曼谷大都会-曼谷": 1,
-    "江西省-南昌市": 1,
+    "江西省-南昌市": 2,
     "江苏省-南通市": 2,
     "黑龙江省-哈尔滨市": 1,
     "新疆维吾尔自治区-乌鲁木齐市": 1,
@@ -36,7 +36,7 @@
   "countries": [
     {
       "name": "China",
-      "value": 162
+      "value": 169
     },
     {
       "name": "United States",
@@ -126,7 +126,7 @@
   "provinces": [
     {
       "name": "江西省",
-      "value": 148
+      "value": 155
     },
     {
       "name": "江苏省",
@@ -845,6 +845,22 @@
       },
       "truncated": false,
       "updatedAt": "2026-12-16T11:00:27.490Z"
+    },
+    "2026-12-19": {
+      "totalSessions": 7,
+      "countries": {
+        "China": 7
+      },
+      "provinces": {
+        "江西省": 7
+      },
+      "unmapped": {
+        "江西省-赣州市": 6,
+        "江西省-南昌市": 1
+      },
+      "articles": {},
+      "truncated": false,
+      "updatedAt": "2026-12-20T03:41:33.812Z"
     }
   }
 }
