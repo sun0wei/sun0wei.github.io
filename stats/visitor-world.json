@@ -3,11 +3,11 @@
   "windowDays": null,
   "retention": "all",
   "windowStart": "2026-10-30",
-  "windowEnd": "2026-12-19",
-  "updatedAt": "2026-12-20T03:41:33.813Z",
+  "windowEnd": "2026-12-24",
+  "updatedAt": "2026-12-25T04:41:02.119Z",
   "truncated": false,
   "unmappedRegions": {
-    "江西省-赣州市": 153,
+    "江西省-赣州市": 156,
     "湖南省-长沙市": 2,
     "安徽省-滁州市": 1,
     "弗吉尼亚州-里士满": 1,
@@ -31,12 +31,13 @@
     "安徽省-蚌埠市": 1,
     "密歇根州-底特律": 1,
     "安徽省-池州市": 1,
-    "广东省-广州市": 1
+    "广东省-广州市": 1,
+    "河北省-沧州市": 1
   },
   "countries": [
     {
       "name": "China",
-      "value": 169
+      "value": 173
     },
     {
       "name": "United States",
@@ -126,7 +127,7 @@
   "provinces": [
     {
       "name": "江西省",
-      "value": 155
+      "value": 158
     },
     {
       "name": "江苏省",
@@ -158,6 +159,10 @@
     },
     {
       "name": "广东省",
+      "value": 1
+    },
+    {
+      "name": "河北省",
       "value": 1
     }
   ],
@@ -861,6 +866,25 @@
       "articles": {},
       "truncated": false,
       "updatedAt": "2026-12-20T03:41:33.812Z"
+    },
+    "2026-12-24": {
+      "totalSessions": 4,
+      "countries": {
+        "China": 4
+      },
+      "provinces": {
+        "江西省": 3,
+        "河北省": 1
+      },
+      "unmapped": {
+        "江西省-赣州市": 3,
+        "河北省-沧州市": 1
+      },
+      "articles": {
+        "/posts/cf161573.html": 2
+      },
+      "truncated": false,
+      "updatedAt": "2026-12-25T04:41:02.119Z"
     }
   }
 }
