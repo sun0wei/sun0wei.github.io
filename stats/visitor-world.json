@@ -3,11 +3,11 @@
   "windowDays": null,
   "retention": "all",
   "windowStart": "2026-10-30",
-  "windowEnd": "2026-12-24",
-  "updatedAt": "2026-12-25T04:41:02.119Z",
+  "windowEnd": "2026-12-27",
+  "updatedAt": "2026-12-28T04:49:59.815Z",
   "truncated": false,
   "unmappedRegions": {
-    "江西省-赣州市": 156,
+    "江西省-赣州市": 159,
     "湖南省-长沙市": 2,
     "安徽省-滁州市": 1,
     "弗吉尼亚州-里士满": 1,
@@ -37,7 +37,7 @@
   "countries": [
     {
       "name": "China",
-      "value": 173
+      "value": 176
     },
     {
       "name": "United States",
@@ -127,7 +127,7 @@
   "provinces": [
     {
       "name": "江西省",
-      "value": 158
+      "value": 161
     },
     {
       "name": "江苏省",
@@ -885,6 +885,21 @@
       },
       "truncated": false,
       "updatedAt": "2026-12-25T04:41:02.119Z"
+    },
+    "2026-12-27": {
+      "totalSessions": 3,
+      "countries": {
+        "China": 3
+      },
+      "provinces": {
+        "江西省": 3
+      },
+      "unmapped": {
+        "江西省-赣州市": 3
+      },
+      "articles": {},
+      "truncated": false,
+      "updatedAt": "2026-12-28T04:49:59.814Z"
     }
   }
 }
