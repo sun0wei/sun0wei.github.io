@@ -2,8 +2,8 @@
   "version": 1,
   "source": "51la-trend-day",
   "startDay": "2025-01-01",
-  "endDay": "2026-12-26",
-  "updatedAt": "2026-12-26T17:11:02.930Z",
+  "endDay": "2027-01-01",
+  "updatedAt": "2027-01-01T19:16:21.657Z",
   "days": [
     {
       "time": "2025-01-01",
@@ -7254,6 +7254,66 @@
       "ip": 1,
       "bounceRate": 0.5,
       "avgDuration": 493969.5
+    },
+    {
+      "time": "2026-12-27",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 3,
+      "pv": 4,
+      "ip": 1,
+      "bounceRate": 0.6667,
+      "avgDuration": 35619
+    },
+    {
+      "time": "2026-12-28",
+      "uv": 1,
+      "newUserCount": 1,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
+    },
+    {
+      "time": "2026-12-29",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
+    },
+    {
+      "time": "2026-12-30",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
+    },
+    {
+      "time": "2026-12-31",
+      "uv": 1,
+      "newUserCount": 0,
+      "sv": 1,
+      "pv": 1,
+      "ip": 1,
+      "bounceRate": 1,
+      "avgDuration": 0
+    },
+    {
+      "time": "2027-01-01",
+      "uv": 0,
+      "newUserCount": 0,
+      "sv": 0,
+      "pv": 0,
+      "ip": 0,
+      "bounceRate": 0,
+      "avgDuration": 0
     }
   ],
   "months": [
@@ -7512,14 +7572,25 @@
     },
     {
       "time": "2026-12",
-      "uv": 52,
-      "newUserCount": 26,
-      "sv": 88,
-      "pv": 376,
-      "ip": 45,
-      "bounceRate": 0.47129230769230773,
-      "avgDuration": 379293.5061346154,
-      "days": 26
+      "uv": 57,
+      "newUserCount": 27,
+      "sv": 95,
+      "pv": 384,
+      "ip": 50,
+      "bounceRate": 0.5458161290322581,
+      "avgDuration": 319266.1341774194,
+      "days": 31
+    },
+    {
+      "time": "2027-01",
+      "uv": 0,
+      "newUserCount": 0,
+      "sv": 0,
+      "pv": 0,
+      "ip": 0,
+      "bounceRate": 0,
+      "avgDuration": 0,
+      "days": 1
     }
   ]
 }
