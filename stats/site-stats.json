@@ -1,11 +1,11 @@
 {
-  "uv": 196,
-  "pv": 2040,
-  "totalPv": 2040,
-  "monthPv": 0,
+  "uv": 197,
+  "pv": 2108,
+  "totalPv": 2108,
+  "monthPv": 68,
   "curUv": 0,
   "curPv": 0,
-  "beforeUv": 0,
-  "beforePv": 0,
-  "updatedAt": "2027-01-02T04:53:35.438Z"
+  "beforeUv": 1,
+  "beforePv": 68,
+  "updatedAt": "2027-01-02T17:43:37.792Z"
 }
